@@ -13,6 +13,7 @@ from django.core.asgi import get_asgi_application
 
 import utils.transport
 pass  # [Git Protector] removed import of quarantined utils.session: import utils.session
+pass  # [Git Protector] removed import of quarantined utils.session: import utils.session
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'auth_system.settings')
 
 application = get_asgi_application()
